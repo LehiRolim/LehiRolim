@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas
+  Qualidade de Software | QA | QA Automation
 </p>
