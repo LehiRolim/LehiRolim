@@ -12,3 +12,9 @@
 - 🗄️ Conhecimento em bancos de dados.
 - 📚 Arquitetura de software e Back-end.
 - 🎯 Testes manuais e automatizados
+
+- <h2 align="center">Linguagens e Tecnologias</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,react,nodejs,docker,git,elixir,html,css,postgres,firebase,supabase,aws,idea,linux,vscode,postman&theme=dark&perline=7" alt="Tecnologias" />
+</p>
