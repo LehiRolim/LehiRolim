@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&text=Lehi%20Rolim&fontColor=38BDF8&fontSize=60&fontFamily=Arial" />
+  <img src="https://readme-typing-svg.demolab.com?font=Audiowide&size=60&color=A855F7&center=true&vCenter=true&width=850&height=100&repeat=false&lines=Lehi+Rolim" alt="Lehi Rolim" />
 </p>
 
 <p align="center">
