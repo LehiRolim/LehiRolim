@@ -6,10 +6,10 @@
  QA | Qualidade de Software | Quality Assurance | Testes de Software | Testes Manuais e Funcionais | Analista de Testes
 </p>
 
-<p align="center">🎓 Graduando em Análise e Desenvolvimento de Sistemas.</p>
-<p align="center">💻 Desenvolvimento de aplicações Web e Mobile.</p>
-<p align="center">⚙️ Desenvolvimento de APIs e integração de sistemas.</p>
-<p align="center">🗄️ Conhecimento em bancos de dados.</p>
-<p align="center">📚 Estudando arquitetura de software e Back-end.</p>
+<p align="center">🎓 Graduando em Análise e Desenvolvimento de Sistemas.
+💻 Desenvolvimento de aplicações Web e Mobile.
+⚙️ Desenvolvimento de APIs e integração de sistemas.
+🗄️ Conhecimento em bancos de dados.
+📚 Estudando arquitetura de software e Back-end.</p>
 
 
