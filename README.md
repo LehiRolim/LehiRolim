@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  Qualidade de Software | QA | QA Automation
+ QA | Qualidade de Software | Quality Assurance | Testes de Software | Testes Manuais e Funcionais | Analista de Testes
 </p>
 
-- 🎓 Graduando em Análise e Desenvolvimento de Sistemas.
+<p align="center">🎓 Graduando em Análise e Desenvolvimento de Sistemas.</p>
 - 💻 Desenvolvimento de aplicações Web e Mobile.
 - ⚙️ Desenvolvimento de APIs e integração de sistemas.
 - 🗄️ Conhecimento em bancos de dados.
