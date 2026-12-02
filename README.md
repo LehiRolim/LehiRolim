@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">🎓 Graduando em Análise e Desenvolvimento de Sistemas.</p>
-- 💻 Desenvolvimento de aplicações Web e Mobile.
-- ⚙️ Desenvolvimento de APIs e integração de sistemas.
-- 🗄️ Conhecimento em bancos de dados.
-- 📚 Estudando arquitetura de software e Back-end.
+<p align="center">💻 Desenvolvimento de aplicações Web e Mobile.</p>
+<p align="center">⚙️ Desenvolvimento de APIs e integração de sistemas.</p>
+<p align="center">🗄️ Conhecimento em bancos de dados.</p>
+<p align="center">📚 Estudando arquitetura de software e Back-end.</p>
 
 
