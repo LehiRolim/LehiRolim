@@ -5,3 +5,11 @@
 <p align="center">
   Qualidade de Software | QA | QA Automation
 </p>
+
+- 🎓 Graduando em Análise e Desenvolvimento de Sistemas.
+- 💻 Desenvolvimento de aplicações Web e Mobile.
+- ⚙️ Desenvolvimento de APIs e integração de sistemas.
+- 🗄️ Conhecimento em bancos de dados.
+- 📚 Estudando arquitetura de software e Back-end.
+
+
